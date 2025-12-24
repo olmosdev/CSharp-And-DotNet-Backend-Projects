@@ -1,0 +1,21 @@
+Using Visual Studio: Tools->NuGet Package Manager->Package Manager Console
+Then: Add-Migration <name>
+Example: Add-Migration InitDB
+With the above, we`ll get a Migrations Folder and inside of it there will be two files. One of them has 
+two methods:
+	Up (To update changes on database)
+	Down (To delete changes on database like Rollback (Use Remove-Migration))
+
+Note: It`s necessary to create the database from Sql Server Management Studio.
+After that, do: Update-Database
+Once the code is executed, we will get many error because .NET 8 has some internal issues. How to solve that?
+Click on the folder of your project (In Visual Studio), this action will display to you a lot of project`s variables, change the value of "InvariantGlobalization" from true to false.
+Then, execute "Update-Database" again.
+
+What happens if we add a new field to our classes that represent tables? Suppose we added
+[Column(TypeName = "decimal(18, 2)")]
+public decimal Alcohol {  get; set; }
+inside the class Beer. Only that class was modified. Since you have added that new feature, you need to run:
+Add-Migration <new_name> Example: Add-Migration AlcoholInBeer
+After that, run: Update-Database
+

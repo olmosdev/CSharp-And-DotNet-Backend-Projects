@@ -1,0 +1,4 @@
+Open the project as C# Solution on Visual Studio 2022. Right click on "Dependencies" and then "Manage NuGet Package".
+After that, click on "Browser" and type the next "Microsoft.EntityFrameworkCore.SqlServer". Press the "Install" button of course. Also, install "Microsoft.EntityFrameworkCore.Tools".
+
+Code first vs Database first

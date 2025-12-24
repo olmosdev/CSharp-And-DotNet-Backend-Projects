@@ -1,0 +1,14 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/bin/Debug/net8.0/Interfaces
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/bin/Debug/net8.0/Interfaces.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/bin/Debug/net8.0/Interfaces.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/bin/Debug/net8.0/Interfaces.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/bin/Debug/net8.0/Interfaces.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/refint/Interfaces.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/Interfaces.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/Interfaces/obj/Debug/net8.0/ref/Interfaces.dll

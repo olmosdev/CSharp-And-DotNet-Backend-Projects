@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|c:\\users\\diego olmos\\desktop\\aprende programaci\u00F3n backend en c# .net\\12 - automappers\\backend\\repository\\beerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|solutionrelative:backend\\repository\\beerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|c:\\users\\diego olmos\\desktop\\aprende programaci\u00F3n backend en c# .net\\12 - automappers\\backend\\services\\beerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|solutionrelative:backend\\services\\beerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|c:\\users\\diego olmos\\desktop\\aprende programaci\u00F3n backend en c# .net\\12 - automappers\\backend\\models\\beer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|solutionrelative:backend\\models\\beer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|c:\\users\\diego olmos\\desktop\\aprende programaci\u00F3n backend en c# .net\\12 - automappers\\backend\\dtos\\beerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|solutionrelative:backend\\dtos\\beerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|c:\\users\\diego olmos\\desktop\\aprende programaci\u00F3n backend en c# .net\\12 - automappers\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B24F903C-721C-468B-AF30-49BB2CCA533F}|Backend\\Backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BeerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Repository\\BeerRepository.cs",
+              "RelativeDocumentMoniker": "Backend\\Repository\\BeerRepository.cs",
+              "ToolTip": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Repository\\BeerRepository.cs",
+              "RelativeToolTip": "Backend\\Repository\\BeerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:53:21.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BeerDto.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\DTOs\\BeerDto.cs",
+              "RelativeDocumentMoniker": "Backend\\DTOs\\BeerDto.cs",
+              "ToolTip": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\DTOs\\BeerDto.cs",
+              "RelativeToolTip": "Backend\\DTOs\\BeerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:52:27.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Beer.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Models\\Beer.cs",
+              "RelativeDocumentMoniker": "Backend\\Models\\Beer.cs",
+              "ToolTip": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Models\\Beer.cs",
+              "RelativeToolTip": "Backend\\Models\\Beer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T17:52:16.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BeerService.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Services\\BeerService.cs",
+              "RelativeDocumentMoniker": "Backend\\Services\\BeerService.cs",
+              "ToolTip": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Services\\BeerService.cs",
+              "RelativeToolTip": "Backend\\Services\\BeerService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwD8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T02:11:24.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\Diego Olmos\\Desktop\\Aprende Programaci\u00F3n Backend en C# .NET\\12 - AutoMappers\\Backend\\Program.cs",
+              "RelativeToolTip": "Backend\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T01:31:09.202Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

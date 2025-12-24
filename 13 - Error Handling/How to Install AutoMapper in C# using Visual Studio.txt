@@ -1,0 +1,5 @@
+Project->Manage NuGet Packages for Solution->Browser
+Type: automapper
+
+Click on: AutoMapper.Extension.Microsoft.DependencyInjection by Jimmy Bogard
+After, click on "Install"

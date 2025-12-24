@@ -1,0 +1,14 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/bin/Debug/net8.0/ClassesAndObjects
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/bin/Debug/net8.0/ClassesAndObjects.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/bin/Debug/net8.0/ClassesAndObjects.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/bin/Debug/net8.0/ClassesAndObjects.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/bin/Debug/net8.0/ClassesAndObjects.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/refint/ClassesAndObjects.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ClassesAndObjects.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/ClassesAndObjects/obj/Debug/net8.0/ref/ClassesAndObjects.dll

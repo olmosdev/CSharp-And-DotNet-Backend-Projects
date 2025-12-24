@@ -1,0 +1,14 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/bin/Debug/net8.0/LambdaExpressions
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/bin/Debug/net8.0/LambdaExpressions.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/bin/Debug/net8.0/LambdaExpressions.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/bin/Debug/net8.0/LambdaExpressions.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/bin/Debug/net8.0/LambdaExpressions.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/refint/LambdaExpressions.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/LambdaExpressions.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/LambdaExpressions/obj/Debug/net8.0/ref/LambdaExpressions.dll

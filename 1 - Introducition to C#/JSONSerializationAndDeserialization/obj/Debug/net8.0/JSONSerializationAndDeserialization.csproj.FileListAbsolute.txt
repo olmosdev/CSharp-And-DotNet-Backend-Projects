@@ -1,0 +1,14 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/bin/Debug/net8.0/JSONSerializationAndDeserialization
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/bin/Debug/net8.0/JSONSerializationAndDeserialization.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/bin/Debug/net8.0/JSONSerializationAndDeserialization.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/bin/Debug/net8.0/JSONSerializationAndDeserialization.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/bin/Debug/net8.0/JSONSerializationAndDeserialization.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/refint/JSONSerializationAndDeserialization.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/JSONSerializationAndDeserialization.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/JSONSerializationAndDeserialization/obj/Debug/net8.0/ref/JSONSerializationAndDeserialization.dll

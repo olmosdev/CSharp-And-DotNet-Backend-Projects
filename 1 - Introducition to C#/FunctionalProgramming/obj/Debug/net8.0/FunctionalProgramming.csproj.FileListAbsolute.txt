@@ -1,0 +1,14 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/bin/Debug/net8.0/FunctionalProgramming
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/bin/Debug/net8.0/FunctionalProgramming.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/bin/Debug/net8.0/FunctionalProgramming.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/bin/Debug/net8.0/FunctionalProgramming.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/bin/Debug/net8.0/FunctionalProgramming.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/refint/FunctionalProgramming.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/FunctionalProgramming.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Introducition to C#/FunctionalProgramming/obj/Debug/net8.0/ref/FunctionalProgramming.dll

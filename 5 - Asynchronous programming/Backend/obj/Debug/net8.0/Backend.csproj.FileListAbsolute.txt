@@ -1,0 +1,128 @@
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/appsettings.Development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/appsettings.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Backend
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Backend.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Backend.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.csproj.AssemblyReference.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets.build.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets.development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets/msbuild.build.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/scopedcss/bundle/Backend.styles.css
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.csproj.CopyComplete
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/refint/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/Backend.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/Controllers/Backend/obj/Debug/net8.0/ref/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/appsettings.Development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/appsettings.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Backend
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Backend.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Backend.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.csproj.AssemblyReference.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets.build.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets.development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets/msbuild.build.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/scopedcss/bundle/Backend.styles.css
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.csproj.CopyComplete
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/refint/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/Backend.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/3 - HTTP Responses/Backend/obj/Debug/net8.0/ref/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.csproj.AssemblyReference.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/refint/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/appsettings.Development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/appsettings.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Backend
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Backend.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Backend.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets.build.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets.development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets/msbuild.build.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/scopedcss/bundle/Backend.styles.css
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.csproj.CopyComplete
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/Backend.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/4 - Dependency Injection/Backend/obj/Debug/net8.0/ref/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/appsettings.Development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/appsettings.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Backend
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Backend.deps.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Backend.runtimeconfig.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.csproj.AssemblyReference.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.AssemblyInfoInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.AssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.csproj.CoreCompileInputs.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cs
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.MvcApplicationPartsAssemblyInfo.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets.build.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets.development.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets/msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets/msbuild.build.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Backend.props
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/staticwebassets.pack.json
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/scopedcss/bundle/Backend.styles.css
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.csproj.CopyComplete
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/refint/Backend.dll
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.pdb
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/Backend.genruntimeconfig.cache
+/home/gabyolmos/Escritorio/C# for Backend Course/5 - Asynchronous programming/Backend/obj/Debug/net8.0/ref/Backend.dll
